@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "robopreflight",
+  "owner": {
+    "name": "StardustModulator"
+  },
+  "metadata": {
+    "description": "RoboPreflight plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "robopreflight",
+      "source": "./",
+      "description": "RoboPreflight (free tier): Preflight checks for robot code — your AI agent runs them before it says \"done\". Deterministic static checks with file:line findings + skills that tell the agent when to run them. Checks: pkg, s2r, urdf.",
+      "version": "1.0.2",
+      "category": "development"
+    }
+  ]
+}

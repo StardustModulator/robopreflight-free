@@ -1,0 +1,8 @@
+Starting >>> demo_cpp
+--- stderr: demo_cpp
+/ws/src/demo_cpp/src/node.cpp:3:10: fatal error: tf2_ros/transform_listener.h: No such file or directory
+    3 | #include "tf2_ros/transform_listener.h"
+compilation terminated.
+gmake[2]: *** [CMakeFiles/node.dir/build.make:76: CMakeFiles/node.dir/src/node.cpp.o] Error 1
+---
+Failed   <<< demo_cpp [2.31s, exited with code 2]

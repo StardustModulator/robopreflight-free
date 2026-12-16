@@ -1,0 +1,14 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+diff_drive_controller:
+  ros__parameters:
+    left_wheel_names: ["left_wheel_joint"]
+    right_wheel_names: ["right_wheel_joint"]
+    base_frame_id: base_link
+    odom_frame_id: odom
+    linear.x.has_velocity_limits: true
+    linear.x.max_velocity: 0.5
+    linear.x.has_acceleration_limits: true
+    linear.x.max_acceleration: 1.0

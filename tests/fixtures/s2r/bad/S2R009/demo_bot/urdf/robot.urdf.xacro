@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<robot name="demo_bot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="base_link"/>
+  <link name="left_wheel"/>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel"/>
+    <axis xyz="0 1 0"/>
+    <limit velocity="10.0"/>
+    <dynamics damping="0.01" friction="0.02"/>
+  </joint>
+  <link name="lidar_link"/>
+  <joint name="lidar_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="lidar_link"/>
+  </joint>
+  <gazebo reference="lidar_link">
+    <sensor name="lidar" type="gpu_lidar">
+      <update_rate>10</update_rate>
+      <noise>
+        <type>gaussian</type>
+        <stddev>0.01</stddev>
+      </noise>
+    </sensor>
+  </gazebo>
+</robot>

@@ -1,0 +1,1 @@
+CMake Error: The current CMakeCache.txt directory /new/ws/build/demo_cpp/CMakeCache.txt is different than the directory /old/ws/build/demo_cpp where CMakeCache.txt was created. This may result in binaries being created in the wrong place.

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "robopreflight",
+  "version": "1.0.2",
+  "description": "RoboPreflight (free tier): Preflight checks for robot code — your AI agent runs them before it says \"done\". Deterministic static checks with file:line findings + skills that tell the agent when to run them. Checks: pkg, s2r, urdf.",
+  "author": {
+    "name": "StardustModulator"
+  },
+  "license": "MIT",
+  "network": {
+    "hosts": []
+  },
+  "keywords": [
+    "robotics",
+    "ros2",
+    "urdf",
+    "ros2_control",
+    "nav2",
+    "mujoco",
+    "gazebo",
+    "rosbag2",
+    "preflight",
+    "lint",
+    "static-analysis"
+  ],
+  "mcpServers": {
+    "robopreflight": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/server.py",
+        "--tier",
+        "free"
+      ]
+    }
+  }
+}

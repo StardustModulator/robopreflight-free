@@ -1,0 +1,3 @@
+node:
+  ros__parameters:
+    rate: 10

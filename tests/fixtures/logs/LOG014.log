@@ -1,0 +1,3 @@
+Summary: 3 packages finished [12.1s]
+  1 package failed: demo_cpp
+  Failed   <<< demo_cpp [2.31s, exited with code 2]

@@ -1,0 +1,4 @@
+ERROR:colcon:colcon build: Duplicate package names not supported:
+- demo_msgs:
+  - src/a/demo_msgs
+  - src/b/demo_msgs

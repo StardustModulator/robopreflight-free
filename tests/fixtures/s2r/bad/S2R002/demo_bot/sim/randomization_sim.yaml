@@ -1,0 +1,4 @@
+domain_randomization:
+  friction_range: [0.5, 1.25]
+  added_mass: [-1.0, 1.0]
+  action_delay_steps: [0, 2]

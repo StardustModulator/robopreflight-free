@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<robot name="fixture" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:include filename="$(find rpf_fixture_description)/urdf/parts.xacro"/>
+  <link name="base_link">
+    <inertial><mass value="1"/><inertia ixx="0.0083" ixy="0" ixz="0" iyy="0.0083" iyz="0" izz="0.015"/></inertial>
+    <collision><geometry><box size="0.3 0.3 0.1"/></geometry></collision>
+  </link>
+  <xacro:plate prefix="$(arg prefix)" parent="base_link"/>
+  <xacro:plate prefix="$(arg prefix)" parent="base_link"/>
+</robot>

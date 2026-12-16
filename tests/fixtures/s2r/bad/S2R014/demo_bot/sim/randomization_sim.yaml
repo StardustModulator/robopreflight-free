@@ -1,0 +1,2 @@
+sim_settings:
+  action_delay_steps: [0, 2]
